@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Scrollbar Hidden */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glassmorphism */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #dddddd;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #5c5c7b;
+  border-radius: 50px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #7878a3;
+}
+
+/* Layout helpers */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Typography sizes */
+.text-10 { font-size: 10px; line-height: 14px; }
+.text-12 { font-size: 12px; line-height: 16px; }
+.text-14 { font-size: 14px; line-height: 20px; }
+.text-16 { font-size: 16px; line-height: 24px; }
+.text-18 { font-size: 18px; line-height: 22px; }
+.text-20 { font-size: 20px; line-height: 24px; }
+.text-24 { font-size: 24px; line-height: 30px; }
+.text-26 { font-size: 26px; line-height: 32px; }
+.text-30 { font-size: 30px; line-height: 38px; }
+.text-36 { font-size: 36px; line-height: 44px; }
+
+/* Input styling */
+.input-class {
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  color: #111827;
+}
+
+/* Remove focus rings inside custom components */
+.sheet-content button {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Home Layout */
+.home {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  overflow-y: auto;
+}
+
+.home-content {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+/* Balance Card */
+.total-balance {
+  display: flex;
+  width: 100%;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: white;
+}
+
+/* Sidebar */
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  justify-content: space-between;
+  border-right: 1px solid #e5e7eb;
+  background: white;
+  padding: 1.5rem;
+}
+
+.sidebar-link {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+/* Profile */
+.profile-banner {
+  height: 120px;
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.profile {
+  position: relative;
+  display: flex;
+  padding: 1.5rem;
+  justify-content: center;
+}
+
+.profile-img {
+  position: absolute;
+  top: -2rem;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 8px solid white;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Cards */
+.bank-card {
+  position: relative;
+  display: flex;
+  height: 190px;
+  max-width: 320px;
+  border-radius: 20px;
+  border: 1px solid white;
+  backdrop-filter: blur(6px);
+}
+
+.bank-card_content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 1.25rem;
+  border-radius: 20px 0 0 20px;
+}
+
+.bank-card_icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  border-radius: 0 20px 20px 0;
+}
+
+/* Buttons */
+.view-all-btn {
+  border: 1px solid #d1d5db;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+}
+
+.form-btn {
+  background: var(--bank-gradient);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+}
+
+
+
+
